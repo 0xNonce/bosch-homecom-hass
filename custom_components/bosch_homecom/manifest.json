@@ -22,7 +22,8 @@
     "homecom_alt"
   ],
   "requirements": [
-    "homecom_alt>=1.10.0"
+    "homecom_alt==1.10.0",
+    "tenacity==9.2.1"
   ],
-  "version": "1.7.0"
+  "version": "1.7.0-cabin1"
 }
